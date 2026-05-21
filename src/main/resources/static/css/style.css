@@ -1,0 +1,165 @@
+/* =========================
+   GLOBAL RESET
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #7f5af0, #2cb67d);
+    padding: 40px;
+    color: #333;
+}
+
+/* =========================
+   PAGE TITLE
+========================= */
+h1 {
+    text-align: center;
+    color: white;
+    margin-bottom: 25px;
+    font-size: 32px;
+}
+
+/* =========================
+   CARD STYLE (TABLE + FORM WRAPPER)
+========================= */
+table {
+    background: #fff;
+    width: 100%;
+    max-width: 900px;
+    margin: auto;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+}
+
+form {
+    background: #fff;
+    width: 100%;
+    max-width: 600px;
+    margin: auto;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+}
+
+/* =========================
+   TABLE STYLING
+========================= */
+table {
+    border-collapse: collapse;
+    overflow: hidden;
+}
+
+thead {
+    background: linear-gradient(90deg, #4F46E5, #6366F1);
+    color: white;
+}
+
+th, td {
+    padding: 14px 16px;
+    text-align: center;
+}
+
+tbody tr {
+    border-bottom: 1px solid #eee;
+    transition: 0.3s;
+}
+
+tbody tr:hover {
+    background: #f3f0ff;
+}
+
+/* =========================
+   LINKS (EDIT / DELETE)
+========================= */
+a {
+    text-decoration: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 14px;
+    margin: 0 3px;
+}
+
+a[href*="edit"] {
+    background: #22c55e;
+    color: white;
+}
+
+a[href*="delete"] {
+    background: #ef4444;
+    color: white;
+}
+
+a:hover {
+    opacity: 0.85;
+}
+
+/* =========================
+   FORM STYLING (LIKE IMAGE)
+========================= */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+label {
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+input {
+    padding: 12px;
+    border: 2px solid #eee;
+    border-radius: 8px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #7f5af0;
+    box-shadow: 0 0 8px rgba(127, 90, 240, 0.3);
+}
+
+/* =========================
+   BUTTON
+========================= */
+button {
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #7f5af0, #2cb67d);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.03);
+    opacity: 0.95;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+    body {
+        padding: 20px;
+    }
+
+    table, form {
+        padding: 15px;
+    }
+
+    th, td {
+        font-size: 14px;
+        padding: 10px;
+    }
+}
